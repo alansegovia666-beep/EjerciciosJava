@@ -6,7 +6,7 @@ public class Divisores {
 
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
-		int cont = 0;
+		int cont = 1;
 		int suma = 0;
 		
 		System.out.print("Dame un número: ");
@@ -21,9 +21,8 @@ public class Divisores {
 				cont++;
 			} 
 		}
-		
+
 		System.out.printf("%d ", num);
-		cont++;
 		
 		if (num == suma) {
 			System.out.printf("%n%d es un número perfecto", num);
